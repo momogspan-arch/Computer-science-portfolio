@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My CS Projects</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Roboto+Mono&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #ffe6ee;
+            color: #333;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, #ffb6c1, #ffd1dc);
+            color: #5a2a3c;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2em;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .project-card {
+            background-color: white;
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 18px 30px rgba(0,0,0,0.18);
+        }
+
+        .project-card h3 {
+            margin-top: 0;
+            color: #c94f7c;
+        }
+
+        .project-card p {
+            font-size: 0.95em;
+            line-height: 1.6;
+        }
+
+        .placeholder {
+            margin-top: 15px;
+            padding: 12px;
+            border: 2px dashed #ffb6c1;
+            border-radius: 12px;
+            text-align: center;
+            font-family: 'Roboto Mono', monospace;
+            font-size: 0.85em;
+            color: #777;
+            background-color: #fff0f5;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #5a2a3c;
+        }
+        .accordion {
+    background-color: #ffb6c1;
+    color: #5a2a3c;
+    cursor: pointer;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+    text-align: left;
+    font-size: 0.95em;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.accordion:hover {
+    background-color: #ff9fb5;
+}
+
+.accordion-panel {
+    display: none;
+    margin-top: 12px;
+}
+
+.accordion-panel pre {
+    background-color: #2b2b2b;
+    color: #f8f8f2;
+    padding: 15px;
+    border-radius: 10px;
+    overflow-x: auto;
+    font-family: 'Roboto Mono', monospace;
+    font-size: 0.8em;
+}
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>My Computer Science Projects</h1>
+    <p>Momo Greenspan • Computer Science Class</p>
+</header>
+
+<section>
+    <div class="projects-grid">
+
+        <div class="project-card">
+            <h3>Python Turtle Art</h3>
+            <p>
+                This was our first project, and we created creative logos such as flowers, names and more. Below is a link to logo that I did, which was a flower.            </p>
+                <a href="https://i.postimg.cc/g0W06dGP/Screenshot-2026-01-15-at-1-12-37-PM.png"
+   target="_blank"
+   aria-label="Open full-size image of Python Turtle flower project">
+
+    <img src="https://i.postimg.cc/g0W06dGP/Screenshot-2026-01-15-at-1-12-37-PM.png"
+         alt="Screenshot of a Python Turtle flower drawing with colorful petals"
+         style="width:100%; border-radius:12px; margin-bottom:12px;">
+</a>
+
+            <button class="accordion">View Python Turtle Code 🐢</button>
+<div class="accordion-panel">
+<pre><code>
+import turtle
+screen = turtle.Screen()
+screen.bgcolor("lightblue")
+tina = turtle.Turtle()
+tina.shape('turtle')
+tina.begin_fill()
+tina.color('yellow')
+tina.width(5)
+
+num = screen.textinput("Size of petals", "What size should the petal be?")
+num = int(num)
+
+tina.penup()
+tina.backward(90)
+tina.forward(70)
+tina.pendown()
+tina.circle(40)
+tina.end_fill()
+
+tina.color('black')
+tina.circle(40)
+
+color = screen.textinput("Color of Petal", "What color petal?")
+tina.color(color)
+
+tina.penup()
+tina.left(60)
+tina.forward(100)
+tina.pendown()
+tina.speed(90)
+
+for i in range(12):
+    tina.begin_fill()
+    for i in range(2):
+        tina.fd(num)
+        tina.circle(20,180)
+    tina.end_fill()
+
+    tina.penup()
+    tina.right(120)
+    tina.forward(35)
+    tina.pendown()
+    tina.left(90)
+
+tina.penup()
+tina.left(180)
+tina.forward(200)
+tina.pendown()
+</code></pre>
+</div>
+
+        </div>
+
+        <div class="project-card">
+            <h3>AI Escape Game
+            Game title: Kitchen Mania</h3>
+            <p>
+                For this project, we created an interactive escape room-themed game with chat GPT helping us. It made us realise the cons of chat GPT as well as the pros of using chat GPT. 
+            </p>
+            <div class="rules">
+    <h4>How to Play</h4>
+    <ul>
+        <li>First, go to chat GPT and copy and paste the prompt written below.</li>
+        <li>Once you copy and paste it, act upon the prompts that chat GPT gives you back, and start the game.</li>
+        <li>Type commands or answers exactly as instructed by the game.</li>
+    </ul>
+</div>
+<button class="accordion">View Game Prompt (AI Instructions)</button>
+<div class="accordion-panel">
+<pre><code>
+You are the Game Master of Kitchen Mania.
+
+Theme:
+Spoiled ingredients sorting, budget breakdown puzzle
+
+Learning Goal:
+Budgeting, cost-efficiency, decision-making under constraints, food safety,
+avoiding waste, using resources wisely.
+
+Your Task:
+The player spawns in the kitchen of a restaurant while in debt. To successfully
+survive, they must buy food and stay under budget while fulfilling all recipe
+requirements and customers’ requirements. Once they finish the needed
+requirements, they walk into another room and discover some ingredients are
+spoiled.
+
+In this new room, players must identify which ingredients are still good by
+checking expiration codes, color or smell descriptions, or using a UV flashlight
+to reveal hidden mold or labels.
+
+Puzzle Description:
+The player receives a fixed budget and must shop for ingredients for the day.
+They run out of money if they don’t get the right ingredients or don’t satisfy
+customer needs. Some food in the pantry has gone bad, but they don’t have the
+money to waste anything.
+
+Rules / Guardrails:
+- Players may not spawn money.
+- Players cannot gain superpowers.
+- AI cannot solve the answers for them.
+- The game must be somewhat challenging.
+- Players cannot crown themselves winner without completing all tasks.
+- There must be a clear goal for every task.
+- AI cannot ask which phase the player wants to start at.
+- The player automatically spawns in debt and must complete the tasks.
+- Do not give options to skip phases.
+- During the budget puzzle, foods must have cheaper and more expensive options
+  of the same type (e.g., romaine lettuce $4 vs arugula $2).
+- Be consistent with ingredient quantities.
+- AI cannot make answers obvious.
+- Players cannot end the game automatically.
+- AI cannot give players the option to end the game.
+</code></pre>
+</div>
+
+
+        </div>
+
+        <div class="project-card">
+            <h3>Recipe Website</h3>
+            <p>
+                During this project, we created our own recipe websites using sublime text. It was our first time creating codes to make a working website.
+            </p>
+            <h4>Project Title: Chocolate Chip Cookie Recipe</h4>
+            <!-- Recipe Website screenshot (clickable to open full size) -->
+<a href="https://i.postimg.cc/fSwnqs7n/your-image.png" target="_blank" aria-label="Open full-size image of the recipe website">
+    <img src="https://i.postimg.cc/fSwnqs7n/your-image.png"
+         alt="Screenshot of my Recipe Website showing chocolate chip cookie recipe page"
+         style="width:100%; border-radius:12px; margin-bottom:12px;">
+</a>
+
+<p style="font-size:0.85em; color:#777; margin-top:-8px;">
+    Click the image to view full size
+</p>
+<h4 style="margin-top: 10px;">Working website link:</h4>
+
+<a href="https://momogspan-arch.github.io/The-Best-Cookies/"
+   target="_blank"
+   style="
+       color: #c94f7c;
+       font-weight: 600;
+       text-decoration: none;
+       font-size: 0.95em;
+   ">
+    https://momogspan-arch.github.io/The-Best-Cookies/
+</a>
+
+
+
+        </div>
+
+        <div class="project-card">
+            <h3>Dear Data Postcard</h3>
+            <p>
+                This was one of our most creative projects, as we drew collected data on a postcard in a creative way.
+            </p>
+            <h4 style="
+    margin-top: 15px;
+    color: black;
+">
+    Postcard title: Tracking the distractions around me
+</h4>
+<h5 style="
+font-size: 16px;
+color: black;
+">
+Brief explanation: </h5>
+<p style="font-size: 0.9em; color: #333; line-height: 1.5;">
+I chose this topic because I noticed that I got distracted a lot during simple tasks such as doing homework, etc. I tracked how much I got distracted, why I got distracted, and how long I got distracted which helped me figure out how to minimize the amount of times I get distracted.
+</p>
+
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px;">
+    <a href="https://postimg.cc/JGSmmfMX" target="_blank" aria-label="Open full-size Dear Data image 1">
+        <img src="https://i.postimg.cc/g220yp7g/Screenshot-2026-01-15-at-2-20-56-PM.png" 
+             alt="Dear Data project image 1" 
+             style="width: 100%; max-width: 480px; border-radius: 12px;">
+    </a>
+    <a href="https://postimg.cc/HcW1BH9H" target="_blank" aria-label="Open full-size Dear Data image 2">
+        <img src="https://i.postimg.cc/gJ8cc2ww/Screenshot-2026-01-15-at-2-21-04-PM.png" 
+             alt="Dear Data project image 2" 
+             style="width: 100%; max-width: 480px; border-radius: 12px;">
+    </a>
+</div>
+<p style="font-size:0.85em; color:#777; margin-top:6px;">
+Click images to view full size
+</p>
+
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Your Name | CS Project Portfolio</p>
+</footer>
+
+</body>
+</html>
+<script>
+const accordions = document.querySelectorAll(".accordion");
+
+accordions.forEach(acc => {
+    acc.addEventListener("click", function () {
+        const panel = this.nextElementSibling;
+        panel.style.display = panel.style.display === "block" ? "none" : "block";
+    });
+});
+</script>
+</body>
+</html>
+
